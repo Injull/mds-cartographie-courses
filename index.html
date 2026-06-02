@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -610,14 +611,14 @@ const DEFAULT_COURSES = [
   { id:"mds120", nom:"MDS 120", couleur:"#F5C842", niveau:2, prix:2425, jours:8, km:100, participants:500, social:2, lifestyle:2, exclusivite:2, depaysement:4, competitif:3, autonomie:4, nuits:4, univers:"desert", categorie:"Porte d'entrée" },
   { id:"handi", nom:"MDS Handi", couleur:"#8B4513", niveau:2, prix:2150, jours:7, km:70, participants:100, social:4, lifestyle:2, exclusivite:3, depaysement:4, competitif:2, autonomie:2, nuits:4, univers:"desert", categorie:"Image RSE" },
   { id:"trek", nom:"MDS Trek", couleur:"#D4722A", niveau:1, prix:2350, jours:10, km:95, participants:500, social:2, lifestyle:2, exclusivite:2, depaysement:4, competitif:1, autonomie:1, nuits:2, univers:"desert", categorie:"Bien-être" },
-  { id:"raid", nom:"MDS Raid", couleur:"#A0522D", niveau:2, prix:2650, jours:8, km:100, participants:250, social:4, lifestyle:3, exclusivite:3, depaysement:4, competitif:3, autonomie:4, nuits:4, univers:"desert", categorie:"Aventure Duo" },
+  { id:"raid", nom:"MDS Raid", couleur:"#A0522D", niveau:2, prix:2650, jours:8, km:100, participants:250, social:4, lifestyle:2, exclusivite:3, depaysement:4, competitif:3, autonomie:4, nuits:4, univers:"desert", categorie:"Aventure Duo" },
   { id:"ultra", nom:"MDS Ultra", couleur:"#6B3020", niveau:3, prix:1950, jours:6, km:130, participants:200, social:1, lifestyle:1, exclusivite:3, depaysement:4, competitif:4, autonomie:4, nuits:5, univers:"desert", categorie:"Performance Extrême" },
   { id:"elles", nom:"MDS Elles Marchent", couleur:"#D4649A", niveau:1, prix:3000, jours:8, km:100, participants:550, social:4, lifestyle:4, exclusivite:2, depaysement:4, competitif:1, autonomie:1, nuits:4, univers:"desert", categorie:"Féminin" },
   { id:"nomad", nom:"MDS Nomad", couleur:"#C4A35A", niveau:2, prix:1000, jours:4, km:52, participants:150, social:2, lifestyle:3, exclusivite:1, depaysement:4, competitif:2, autonomie:4, nuits:0, univers:"desert", categorie:"Entrée Prix" },
   { id:"charity", nom:"MDS Désert Charity", couleur:"#B8860B", niveau:1, prix:5000, jours:5, km:15, participants:40, social:4, lifestyle:4, exclusivite:4, depaysement:4, competitif:1, autonomie:1, nuits:2, univers:"desert", categorie:"Corporate Premium" },
   { id:"ultim8", nom:"MDS Ultim'8", couleur:"#1E1E1E", niveau:4, prix:8000, jours:11, km:800, participants:175, social:1, lifestyle:1, exclusivite:4, depaysement:4, competitif:4, autonomie:2, nuits:2, univers:"desert", categorie:"Vitrine Élite" },
   { id:"training", nom:"MDS Training Camp", couleur:"#6B7C3F", niveau:1, prix:1200, jours:7, km:0, participants:40, social:3, lifestyle:3, exclusivite:2, depaysement:4, competitif:1, autonomie:2, nuits:7, univers:"desert", categorie:"Recrutement" },
-  { id:"crazyloops", nom:"MDS Crazy Loops", couleur:"#2E7DBF", niveau:2, prix:82, jours:3, km:30, participants:800, social:4, lifestyle:2, exclusivite:1, depaysement:1, competitif:2, autonomie:1, nuits:2, univers:"montagne", categorie:"Mass Market" }
+  { id:"crazyloops", nom:"MDS Crazy Loops", couleur:"#2E7DBF", niveau:2, prix:82, jours:3, km:30, participants:800, social:3, lifestyle:2, exclusivite:1, depaysement:1, competitif:2, autonomie:1, nuits:2, univers:"montagne", categorie:"Mass Market" }
 ];
 
 let courses = [];
@@ -631,7 +632,7 @@ let bubbleSizeVar = { mapping1: 'jours', mapping2: 'jours', mapping3: 'prix' };
 // LOCAL STORAGE
 // =====================================================
 function loadFromLocal() {
-  const stored = localStorage.getItem('waa_courses_v4');
+  const stored = localStorage.getItem('waa_courses_v5');
   if (stored) {
     try { courses = JSON.parse(stored); return; } catch(e) {}
   }
@@ -639,7 +640,7 @@ function loadFromLocal() {
 }
 
 function saveToLocal() {
-  localStorage.setItem('waa_courses_v4', JSON.stringify(courses));
+  localStorage.setItem('waa_courses_v5', JSON.stringify(courses));
   showNotif('✓ Données sauvegardées');
 }
 
